@@ -3,13 +3,6 @@
 
 An independent enterprise-style distributed systems project demonstrating asynchronous service communication, transactional consistency, reliable event publishing and idempotent event consumption using Java, Spring Boot, Apache Kafka and PostgreSQL.
 
-## Project Status
-
-- Implementation completed.
-- Docker Compose build successful.
-- End-to-end event processing verified locally.
-- Source code published on GitHub.
-- GitHub Actions CI passed on the initial commit.
 
 ## Engineering Objectives
 
