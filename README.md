@@ -1,6 +1,5 @@
 # Event-Driven Microservices System
 
-[![Java CI](https://github.com/bidhyasagar7/event-driven-microservices/actions/workflows/ci.yml/badge.svg)](https://github.com/bidhyasagar7/event-driven-microservices/actions/workflows/ci.yml)
 
 An independent enterprise-style distributed systems project demonstrating asynchronous service communication, transactional consistency, reliable event publishing and idempotent event consumption using Java, Spring Boot, Apache Kafka and PostgreSQL.
 
